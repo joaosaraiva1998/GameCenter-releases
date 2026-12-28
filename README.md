@@ -15,11 +15,16 @@ O instalador ainda não está assinado digitalmente, por isso o Windows (SmartSc
 
 ## Atualizações
 
-A app verifica sozinha se há uma versão nova consultando a última Release deste repositório. Quando existe, mostra-o em Definições. A instalação da nova versão é feita por ti, a partir do novo instalador.
+Ao abrir, a app consulta a última Release deste repositório. A partir da versão 1.0.52, quando há uma versão nova, uma janela mostra as novidades e pergunta o que queres fazer:
+
+- **Atualizar agora:** transfere o instalador, confirma o SHA-256 e abre-o.
+- **Agora não:** não transfere nada e volta a perguntar na próxima vez que abrires a app.
+
+Nada é transferido antes de aceitares. Podes desligar esta procura em Definições › Idioma › Versões do Game Hub.
 
 ## Privacidade
 
-A app guarda os dados no teu PC. As palavras-passe não são lidas nem guardadas pela app; os inícios de sessão são feitos nas páginas oficiais de cada loja.
+A app guarda os dados no teu PC. Os inícios de sessão são feitos nas páginas oficiais de cada loja. Na EA e na Battle.net podes escolher guardar a palavra-passe, para a app entrar sozinha: fica no teu PC, cifrada pelo Windows, e só é escrita na página oficial da loja.
 
 ## Código
 
