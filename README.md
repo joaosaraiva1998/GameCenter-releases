@@ -1,11 +1,13 @@
 # Game Hub: instaladores
 
-Este repositório guarda só os instaladores do **Game Hub**, uma app para Windows que junta as bibliotecas de jogos de várias lojas (Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net e outras) num só sítio.
+Este repositório guarda só os instaladores do **Game Hub**, uma app para Windows que junta as bibliotecas de jogos de várias lojas (Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net e outras), os jogos retro e os que adicionas à mão num só sítio.
+
+**Requisitos:** Windows 10 ou 11, 64 bits. Não é preciso ser administrador. A app está em português e inglês.
 
 ## Como instalar
 
 1. Abre a página de [Releases](https://github.com/joaosaraiva1998/GameCenter-releases/releases/latest).
-2. Descarrega o ficheiro `Game-Hub-Setup-X.Y.Z.exe` da versão mais recente.
+2. Descarrega o ficheiro `Game-Hub-Setup-X.Y.Z.exe` da versão mais recente. O `.zip` tem o mesmo instalador e o guia da app; o `.sha256` serve para confirmar o ficheiro.
 3. Confirma a integridade (opcional, ver [SECURITY.md](SECURITY.md)).
 4. Executa o instalador.
 
@@ -22,11 +24,17 @@ A partir da versão 1.0.55, a app atualiza-se sozinha:
 - **Instalação:** cerca de dois minutos depois de fechares ou minimizares a janela, se nenhum jogo da tua biblioteca estiver aberto. Se escolheres **Sair**, instala nessa altura e não volta a abrir.
 - **Os teus dados:** as contas, os jogos, os favoritos e as definições ficam como estavam.
 
+Depois de atualizar, a janela **Novidades** mostra o que mudou na versão atual e nas duas anteriores. As outras estão nas [Releases](https://github.com/joaosaraiva1998/GameCenter-releases/releases).
+
 Para não esperares, usa **Procurar agora**, **Ver o que muda…** e **Atualizar agora** em Definições › Idioma › Versões do Game Hub.
 
 Para desligar, tira o visto de **Atualizar o Game Hub sozinho, em segundo plano**, no mesmo sítio. Com isso desligado, a app só procura e transfere versões novas quando lho pedires.
 
 Da 1.0.52 à 1.0.54, a app pergunta antes de transferir: escolhe **Atualizar agora** uma vez. Nas versões anteriores, descarrega o instalador mais recente e executa-o.
+
+## Reportar um erro
+
+A partir da versão 1.0.61, usa **Definições › Idioma › Registos de Erros › Reportar um erro…**, ou **Reportar…** numa mensagem de erro. Descreves o problema, vês e mudas o texto todo, e a app abre aqui uma [Issue](https://github.com/joaosaraiva1998/GameCenter-releases/issues) já preenchida. Só tu a envias, com a tua conta do GitHub. As Issues são públicas: não escrevas dados pessoais. Para uma falha de segurança, segue o [SECURITY.md](SECURITY.md).
 
 ## Privacidade
 
