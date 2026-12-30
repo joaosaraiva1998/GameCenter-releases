@@ -15,12 +15,18 @@ O instalador ainda não está assinado digitalmente, por isso o Windows (SmartSc
 
 ## Atualizações
 
-Ao abrir, a app consulta a última Release deste repositório. A partir da versão 1.0.52, quando há uma versão nova, uma janela mostra as novidades e pergunta o que queres fazer:
+A partir da versão 1.0.55, a app atualiza-se sozinha:
 
-- **Atualizar agora:** transfere o instalador, confirma o SHA-256 e abre-o.
-- **Agora não:** não transfere nada e volta a perguntar na próxima vez que abrires a app.
+- **Procura:** ao abrir e de 6 em 6 horas, consulta a última Release deste repositório.
+- **Transferência:** se houver uma versão nova, transfere o instalador em segundo plano e confirma o SHA-256.
+- **Instalação:** cerca de dois minutos depois de fechares ou minimizares a janela, se nenhum jogo da tua biblioteca estiver aberto. Se escolheres **Sair**, instala nessa altura e não volta a abrir.
+- **Os teus dados:** as contas, os jogos, os favoritos e as definições ficam como estavam.
 
-Nada é transferido antes de aceitares. Podes desligar esta procura em Definições › Idioma › Versões do Game Hub.
+Para não esperares, usa **Procurar agora**, **Ver o que muda…** e **Atualizar agora** em Definições › Idioma › Versões do Game Hub.
+
+Para desligar, tira o visto de **Atualizar o Game Hub sozinho, em segundo plano**, no mesmo sítio. Com isso desligado, a app só procura e transfere versões novas quando lho pedires.
+
+Da 1.0.52 à 1.0.54, a app pergunta antes de transferir: escolhe **Atualizar agora** uma vez. Nas versões anteriores, descarrega o instalador mais recente e executa-o.
 
 ## Privacidade
 
