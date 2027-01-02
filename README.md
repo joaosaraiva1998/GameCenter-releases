@@ -7,7 +7,7 @@ Este repositório guarda só os instaladores do **Game Hub**, uma app para Windo
 ## Como instalar
 
 1. Abre a página de [Releases](https://github.com/joaosaraiva1998/GameCenter-releases/releases/latest).
-2. Descarrega o ficheiro `Game-Hub-Setup-X.Y.Z.exe` da versão mais recente. O `.zip` tem o mesmo instalador e o guia da app; o `.sha256` serve para confirmar o ficheiro.
+2. Descarrega o ficheiro `Game-Hub-Setup-X.Y.Z.exe` da versão mais recente. O `.zip` tem o mesmo instalador e o guia da app; o `.sha256` serve para confirmar o ficheiro. O `.sig` é a assinatura que a app confirma quando se atualiza; não precisas de o descarregar.
 3. Confirma a integridade (opcional, ver [SECURITY.md](SECURITY.md)).
 4. Executa o instalador.
 
@@ -21,7 +21,7 @@ A partir da versão 1.0.62, a app avisa quando há uma versão nova e tu decides
 
 - **Procura:** ao abrir e de 6 em 6 horas, consulta a última Release deste repositório.
 - **Aviso:** se houver uma versão nova, aparece um aviso num canto da janela, com **Atualizar agora**, **Ver o que muda…** e **Mais tarde**. A app não transfere nem instala nada sem pedires.
-- **Atualizar agora:** transfere o instalador, confirma o SHA-256, instala e volta a abrir a app.
+- **Atualizar agora:** transfere o instalador, confirma o SHA-256 e, a partir da 1.0.65, também a assinatura do Game Hub, instala e volta a abrir a app.
 - **Os teus dados:** as contas, os jogos, os favoritos e as definições ficam como estavam.
 
 Também podes usar **Procurar agora** em **Definições › Ajuda e Privacidade › Versões do Game Hub**.
